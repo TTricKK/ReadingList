@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <title>Book List</title>
+    </head>
+    <body>
+        <h1>Reading List</h1>
+        {% for book in books %}
+            <h2>{{ book.title }}</h2>
+            <p>{{ book.author }}</p>
+            <P>{{ book.get_status_display }}</P>
+        {% empty %}
+            <p>No books in the reading list.</p>
+        {% endfor %}
+    </body>
+</html>
